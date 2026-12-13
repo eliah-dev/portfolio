@@ -90,9 +90,67 @@ h1 {
   color: var(--ink);
 }
 
+/* ── Projeto ──────────────────────────────────────────────────────────────── */
+.project {
+  margin-top: clamp(3rem, 8vh, 4.5rem);
+}
+
+.project-link {
+  display: grid;
+  gap: 0.4rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.project-name {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35em;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 0.32em;
+  transition: text-decoration-color 140ms ease;
+}
+
+.project-note {
+  max-width: 28rem;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  text-wrap: pretty;
+}
+
+.project-link:hover .project-name,
+.project-link:focus-visible .project-name {
+  text-decoration-color: currentColor;
+}
+
+.project-link:hover .arrow,
+.project-link:focus-visible .arrow {
+  transform: translate(0.12em, -0.12em);
+}
+
+.project-link:focus-visible {
+  outline: none;
+}
+
+.project-link:focus-visible .project-name {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+  border-radius: 1px;
+}
+
+.project:focus-within .project-name {
+  text-decoration-color: currentColor;
+}
+
 /* ── Links ────────────────────────────────────────────────────────────────── */
 .links {
-  margin-top: clamp(3rem, 8vh, 4.5rem);
+  margin-top: clamp(2.5rem, 6vh, 3.5rem);
 }
 
 .label {
